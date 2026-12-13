@@ -22,9 +22,9 @@ $$
 
 Where:
 - `N`: Number of observations.
-- \(x_i\): Individual observation.
-- \(\mu\): Population mean.
-- \(\sigma\): Population standard deviation.
+- $x_i$: Individual observation.
+- $\mu$: Population mean.
+- $\sigma$: Population standard deviation.
 
 ## Sample Standard Deviation
 
@@ -36,8 +36,8 @@ $$
 
 Where:
 - `n`: Number of observations.
-- \(x_i\): Individual observation.
-- \(\bar{x}\): Sample mean.
+- $x_i$: Individual observation.
+- $\bar{x}$: Sample mean.
 - `s`: Sample standard deviation.
 
 **Important:** The sample formula divides by `n - 1` instead of `n`. This is called Bessel's correction and helps produce an unbiased estimate of the population variance.
@@ -125,13 +125,13 @@ For common distributions:
 
 | Distribution | Standard Deviation |
 |---|---|
-| Bernoulli | \(\sqrt{p(1-p)}\) |
-| Binomial | \(\sqrt{np(1-p)}\) |
-| Poisson | \(\sqrt{\lambda}\) |
-| Geometric | \(\frac{\sqrt{1-p}}{p}\) |
-| Hypergeometric | \(\sqrt{n\frac{K}{M}(1-\frac{K}{M})\frac{M-n}{M-1}}\) |
-| Normal | \(\sigma\) |
-| Exponential | \(1/\lambda\) |
+| Bernoulli | $$\sqrt{p(1-p)}$$ |
+| Binomial | $$\sqrt{np(1-p)}$$ |
+| Poisson | $$\sqrt{\lambda}$$ |
+| Geometric | $$\frac{\sqrt{1-p}}{p}$$ |
+| Hypergeometric | $$\sqrt{n\frac{K}{M}(1-\frac{K}{M})\frac{M-n}{M-1}}$$ |
+| Normal | $$\sigma$$ |
+| Exponential | $$1/\lambda$$ |
 
 ## Standard Scores (Z-Scores)
 
@@ -143,8 +143,8 @@ $$
 
 Where:
 - `x`: Observation.
-- \(\mu\): Mean.
-- \(\sigma\): Standard deviation.
+- $\mu$: Mean.
+- $\sigma$: Standard deviation.
 
 Interpretation:
 
@@ -173,23 +173,23 @@ For an approximately normal distribution, the empirical rule describes how much 
 
 | Interval | Approximate proportion |
 |---|---:|
-| \(\mu \pm 1\sigma\) | 68% |
-| \(\mu \pm 2\sigma\) | 95% |
-| \(\mu \pm 3\sigma\) | 99.7% |
+| $$\mu \pm 1\sigma$$ | 68% |
+| $$\mu \pm 2\sigma$$ | 95% |
+| $$\mu \pm 3\sigma$$ | 99.7% |
 
 This rule is only applicable to distributions that are approximately normal.
 
 ## Quick Reference
 
-| Concept | Formula / Function |
-|---|---|
-| Population standard deviation | \(\sigma=\sqrt{\frac{\sum(x_i-\mu)^2}{N}}\) |
-| Sample standard deviation | \(s=\sqrt{\frac{\sum(x_i-\bar{x})^2}{n-1}}\) |
-| Standard deviation | \(\sigma=\sqrt{Var(X)}\) |
-| Z-score | \(z=\frac{x-\mu}{\sigma}\) |
-| NumPy population SD | `np.std(data)` |
-| NumPy sample SD | `np.std(data, ddof=1)` |
-| SciPy sample SD | `stats.tstd(data)` |
+| Concept                       | Formula / Function                           |
+| ----------------------------- | -------------------------------------------- |
+| Population standard deviation | $$\sigma=\sqrt{\frac{\sum(x_i-\mu)^2}{N}}$$  |
+| Sample standard deviation     | $$s=\sqrt{\frac{\sum(x_i-\bar{x})^2}{n-1}}$$ |
+| Standard deviation            | $$\sigma=\sqrt{Var(X)}$$                     |
+| Z-score                       | $$z=\frac{x-\mu}{\sigma}$$                   |
+| NumPy population SD           | `np.std(data)`                               |
+| NumPy sample SD               | `np.std(data, ddof=1)`                       |
+| SciPy sample SD               | `stats.tstd(data)`                           |
 
 ## Important Notes
 

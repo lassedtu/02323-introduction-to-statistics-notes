@@ -174,11 +174,11 @@ $$
 
 | Concept | Formula |
 |---|---|
-| PMF | \(P(X=k)=(1-p)^{k-1}p\) |
-| CDF | \(P(X\leq k)=1-(1-p)^k\) |
-| Survival function | \(P(X>k)=(1-p)^k\) |
-| Expected value | \(E(X)=1/p\) |
-| Variance | \(Var(X)=(1-p)/p^2\) |
+| PMF | $$P(X=k)=(1-p)^{k-1}p$$ |
+| CDF | $$P(X\leq k)=1-(1-p)^k$$ |
+| Survival function | $$P(X>k)=(1-p)^k$$ |
+| Expected value | $$E(X)=1/p$$ |
+| Variance | $$Var(X)=(1-p)/p^2$$ |
 | SciPy | `stats.geom(p)` |
 | PMF in SciPy | `stats.geom.pmf(k, p)` |
 | CDF in SciPy | `stats.geom.cdf(k, p)` |

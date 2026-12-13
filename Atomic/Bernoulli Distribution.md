@@ -1,5 +1,3 @@
-## Definition
-
 The Bernoulli Distribution describes a single random trial with exactly two possible outcomes: success or failure.
 
 It is a special case of the Binomial Distribution with exactly one trial.

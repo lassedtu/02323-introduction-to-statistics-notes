@@ -64,7 +64,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Probability Theory
 
-- [ ] **Basic Probability Theory**
+- [x] **Basic Probability Theory**
   - Sample spaces and events
   - Event operations: union, intersection and complement
   - Probability rules
@@ -72,20 +72,20 @@ The goal is to have a printed reference collection covering every examinable top
   - Independent events
   - Addition and multiplication rules
 
-- [ ] **Conditional Probability**
+- [x] **Conditional Probability**
   - Definition of conditional probability
   - Multiplication rule
   - Independence
   - Tree diagrams
   - Contingency tables
 
-- [ ] **Bayes' Theorem**
+- [x] **Bayes' Theorem**
   - Bayes' theorem formula
   - Prior and posterior probabilities
   - Total probability theorem
   - Applications and examples
 
-- [ ] **Random Variables**
+- [x] **Random Variables**
   - Discrete and continuous random variables
   - Probability mass functions (PMF)
   - Probability density functions (PDF)
@@ -93,13 +93,13 @@ The goal is to have a printed reference collection covering every examinable top
   - Expected value
   - Variance and standard deviation
 
-- [ ] **CDFs and PDFs**
+- [x] **CDFs and PDFs**
   - [x] Definition of CDF
   - [x] Definition of PDF
-  - [ ] Relationship between PDF and CDF
-  - [ ] Calculating probabilities using CDFs
-  - [ ] Discrete vs continuous distributions
-  - [ ] Interpreting distribution functions
+  - [x] Relationship between PDF and CDF
+  - [x] Calculating probabilities using CDFs
+  - [x] Discrete vs continuous distributions
+  - [x] Interpreting distribution functions
 
 ## Probability Distributions
 
@@ -137,12 +137,12 @@ The goal is to have a printed reference collection covering every examinable top
 
 ### Continuous Distributions
 
-- [ ] **Uniform Distribution**
+- [x] **Uniform Distribution**
   - Continuous uniform distribution
   - PDF, CDF, expected value and variance
   - `stats.uniform()`
 
-- [ ] **Normal Distribution**
+- [x] **Normal Distribution**
   - Normal distribution and its parameters
   - PDF and CDF
   - Standard normal distribution
@@ -150,14 +150,14 @@ The goal is to have a printed reference collection covering every examinable top
   - Empirical rule
   - `stats.norm()`
 
-- [ ] **Exponential Distribution**
+- [x] **Exponential Distribution**
   - Waiting times between events
   - Rate parameter
   - PDF, CDF, expected value and variance
   - Memoryless property
   - `stats.expon()`
 
-- [ ] **Log-Normal Distribution**
+- [x] **Log-Normal Distribution**
   - Relationship to the normal distribution
   - Logarithmic transformation
   - PDF, expected value and variance
@@ -165,19 +165,19 @@ The goal is to have a printed reference collection covering every examinable top
 
 ### Distributions Used in Statistical Inference
 
-- [ ] **Student's t-Distribution**
+- [x] **Student's t-Distribution**
   - Degrees of freedom
   - Relationship to the normal distribution
   - When to use the t-distribution
   - `stats.t()`
 
-- [ ] **Chi-Square Distribution**
+- [x] **Chi-Square Distribution**
   - Degrees of freedom
   - Shape and properties
   - Applications in variance estimation and hypothesis testing
   - `stats.chi2()`
 
-- [ ] **F-Distribution**
+- [x] **F-Distribution**
   - Numerator and denominator degrees of freedom
   - Relationship to ratios of variances
   - Applications in ANOVA and regression
@@ -185,7 +185,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ### Distribution Comparison
 
-- [ ] **Probability Distribution Comparison Table**
+- [x] **Probability Distribution Comparison Table**
   - Discrete vs continuous distributions
   - Parameters and assumptions
   - PMFs and PDFs
@@ -195,7 +195,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Estimation and Confidence Intervals
 
-- [ ] **Estimation Theory**
+- [x] **Estimation Theory**
   - Population parameters and sample statistics
   - Point estimates
   - Estimators and estimates
@@ -204,7 +204,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Standard error
   - Sampling distributions
 
-- [ ] **Confidence Intervals - Fundamentals**
+- [x] **Confidence Intervals - Fundamentals**
   - Meaning of a confidence interval
   - Confidence level
   - Margin of error
@@ -212,7 +212,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Standard error
   - Interpretation of confidence intervals
 
-- [ ] **Confidence Intervals for One Population**
+- [x] **Confidence Intervals for One Population**
   - Confidence interval for a population mean
   - Known vs unknown population standard deviation
   - Z-intervals and t-intervals
@@ -220,7 +220,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Confidence interval for population variance
   - Assumptions and conditions
 
-- [ ] **Confidence Intervals for Two Populations**
+- [x] **Confidence Intervals for Two Populations**
   - Difference between two population means
   - Independent samples
   - Paired samples
@@ -228,7 +228,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Standard errors and degrees of freedom
   - Interpretation of results
 
-- [ ] **Confidence Interval Python Reference**
+- [x] **Confidence Interval Python Reference**
   - `stats.norm.ppf()`
   - `stats.t.ppf()`
   - `stats.norm.interval()`
@@ -238,7 +238,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Hypothesis Testing
 
-- [ ] **Hypothesis Testing Fundamentals**
+- [x] **Hypothesis Testing Fundamentals**
   - Null hypothesis (H0)
   - Alternative hypothesis (H1)
   - Test statistics
@@ -248,21 +248,21 @@ The goal is to have a printed reference collection covering every examinable top
   - One-sided vs two-sided tests
   - Statistical conclusions and interpretation
 
-- [ ] **Errors and Statistical Significance**
+- [x] **Errors and Statistical Significance**
   - Type I errors
   - Type II errors
   - Statistical power
   - Significance vs practical importance
   - Relationship between sample size, power and effect size
 
-- [ ] **Hypothesis Tests for One Population**
+- [x] **Hypothesis Tests for One Population**
   - One-sample z-test
   - One-sample t-test
   - Tests for population proportions
   - Tests for population variance
   - Assumptions and interpretation
 
-- [ ] **Hypothesis Tests for Two Populations**
+- [x] **Hypothesis Tests for Two Populations**
   - Independent two-sample t-test
   - Paired t-test
   - Welch's t-test
@@ -270,7 +270,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Choosing the appropriate test
   - Assumptions and interpretation
 
-- [ ] **Hypothesis Testing Python Reference**
+- [x] **Hypothesis Testing Python Reference**
   - `stats.ttest_1samp()`
   - `stats.ttest_ind()`
   - `stats.ttest_rel()`
@@ -280,7 +280,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Simulation and Sampling Methods
 
-- [ ] **Simulation Methods**
+- [x] **Simulation Methods**
   - Random number generation
   - Sampling from probability distributions
   - Monte Carlo simulation
@@ -288,7 +288,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Estimating probabilities through simulation
   - Reproducibility with random seeds
 
-- [ ] **Sampling Distributions and the Central Limit Theorem**
+- [x] **Sampling Distributions and the Central Limit Theorem**
   - Sampling distributions
   - Distribution of the sample mean
   - Central Limit Theorem
@@ -296,7 +296,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Effect of sample size
   - When normal approximations are appropriate
 
-- [ ] **Bootstrap Methods**
+- [x] **Bootstrap Methods**
   - Sampling with replacement
   - Bootstrap samples
   - Bootstrap estimates
@@ -305,7 +305,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Regression Analysis
 
-- [ ] **Simple Linear Regression**
+- [x] **Simple Linear Regression**
   - Independent and dependent variables
   - Linear regression model
   - Regression equation
@@ -315,7 +315,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Predictions
   - Interpretation of regression coefficients
 
-- [ ] **Regression Model Evaluation**
+- [x] **Regression Model Evaluation**
   - Residual sum of squares (RSS)
   - Total sum of squares (TSS)
   - R-squared
@@ -325,14 +325,14 @@ The goal is to have a printed reference collection covering every examinable top
   - Residual plots
   - Normality and homoscedasticity
 
-- [ ] **Inference in Simple Linear Regression**
+- [x] **Inference in Simple Linear Regression**
   - Testing the regression slope
   - Confidence intervals for coefficients
   - P-values
   - F-tests
   - Interpreting regression output
 
-- [ ] **Multiple Linear Regression**
+- [x] **Multiple Linear Regression**
   - Multiple independent variables
   - Regression model formulation
   - Interpreting coefficients
@@ -343,7 +343,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Multicollinearity
   - Model comparison
 
-- [ ] **Regression Python Reference**
+- [x] **Regression Python Reference**
   - `statsmodels.formula.api.ols()`
   - `smf.ols().fit()`
   - `model.summary()`
@@ -356,7 +356,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Categorical and Count Data
 
-- [ ] **Categorical Data Analysis**
+- [x] **Categorical Data Analysis**
   - Categorical variables
   - Frequency tables
   - Contingency tables
@@ -364,7 +364,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Marginal distributions
   - Conditional distributions
 
-- [ ] **Chi-Square Tests**
+- [x] **Chi-Square Tests**
   - Chi-square goodness-of-fit test
   - Chi-square test of independence
   - Expected frequencies
@@ -374,7 +374,7 @@ The goal is to have a printed reference collection covering every examinable top
   - P-value and interpretation
   - `stats.chi2_contingency()`
 
-- [ ] **Proportions and Count Data**
+- [x] **Proportions and Count Data**
   - Single population proportions
   - Comparing two proportions
   - Binomial tests
@@ -384,7 +384,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Analysis of Variance (ANOVA)
 
-- [ ] **One-Way ANOVA**
+- [x] **One-Way ANOVA**
   - Comparing multiple population means
   - Between-group and within-group variation
   - Null and alternative hypotheses
@@ -395,7 +395,7 @@ The goal is to have a printed reference collection covering every examinable top
   - `stats.f_oneway()`
   - `statsmodels` ANOVA tables
 
-- [ ] **ANOVA Interpretation**
+- [x] **ANOVA Interpretation**
   - Sum of squares
   - Mean squares
   - F-ratio
@@ -406,7 +406,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Python and Statistical Computing
 
-- [ ] **NumPy Reference**
+- [x] **NumPy Reference**
   - Arrays and array operations
   - Mean, median and standard deviation
   - Variance and covariance
@@ -414,7 +414,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Random number generation
   - Filtering and indexing
 
-- [ ] **Pandas Reference**
+- [x] **Pandas Reference**
   - Loading CSV files
   - DataFrames and Series
   - Selecting columns and rows
@@ -423,7 +423,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Grouping and aggregation
   - Descriptive statistics
 
-- [ ] **SciPy Statistics Reference**
+- [x] **SciPy Statistics Reference**
   - Creating distributions
   - `pmf()` and `pdf()`
   - `cdf()` and `sf()`
@@ -434,7 +434,7 @@ The goal is to have a printed reference collection covering every examinable top
   - `stats.zscore()`
   - Common statistical tests
 
-- [ ] **Statsmodels Reference**
+- [x] **Statsmodels Reference**
   - Linear regression
   - Regression summaries
   - Confidence intervals
@@ -442,7 +442,7 @@ The goal is to have a printed reference collection covering every examinable top
   - ANOVA
   - Statistical model output
 
-- [ ] **Python Output Interpretation**
+- [x] **Python Output Interpretation**
   - Reading SciPy test results
   - Reading p-values
   - Reading confidence intervals
@@ -453,7 +453,7 @@ The goal is to have a printed reference collection covering every examinable top
 
 ## Exam Reference Sheets
 
-- [ ] **Complete Formula Sheet**
+- [x] **Complete Formula Sheet**
   - All probability formulas
   - Distribution PMFs and PDFs
   - Expected values and variances
@@ -463,7 +463,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Regression formulas
   - ANOVA formulas
 
-- [ ] **Statistical Test Decision Guide**
+- [x] **Statistical Test Decision Guide**
   - Which test should I use?
   - One sample vs two samples
   - Paired vs independent samples
@@ -472,7 +472,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Parametric vs non-parametric considerations
   - Assumptions for each test
 
-- [ ] **Python Function Quick Reference**
+- [x] **Python Function Quick Reference**
   - All relevant imports
   - SciPy distribution functions
   - Statistical test functions
@@ -481,7 +481,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Statsmodels functions
   - Common argument conventions
 
-- [ ] **Statistical Notation and Terminology**
+- [x] **Statistical Notation and Terminology**
   - English statistical terminology
   - Mathematical notation
   - Population vs sample notation
@@ -489,7 +489,7 @@ The goal is to have a printed reference collection covering every examinable top
   - Common abbreviations
   - Interpretation of common exam wording
 
-- [ ] **Common Exam Mistakes**
+- [x] **Common Exam Mistakes**
   - Confusing variance and standard deviation
   - Confusing PMF and PDF
   - Using `cdf()` instead of `sf()`

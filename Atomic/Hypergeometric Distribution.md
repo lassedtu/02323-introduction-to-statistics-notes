@@ -33,9 +33,9 @@ P(X=k)=
 $$
 
 Where:
-- \(\binom{K}{k}\): Ways to select `k` successes.
-- \(\binom{M-K}{n-k}\): Ways to select the remaining failures.
-- \(\binom{M}{n}\): Total possible samples.
+- $\binom{K}{k}$: Ways to select `k` successes.
+- $\binom{M-K}{n-k}$: Ways to select the remaining failures.
+- $\binom{M}{n}$: Total possible samples.
 
 ### Cumulative Distribution Function (CDF)
 
@@ -170,7 +170,7 @@ $$
 | Selection | Independent trials | Without replacement |
 | Population | Fixed number of trials | Finite population |
 | Probability of success | Constant | Changes after each draw |
-| Expected value | \(np\) | \(nK/M\) |
+| Expected value | $$np$$ | $$nK/M$$ |
 | SciPy | `stats.binom(n, p)` | `stats.hypergeom(M, K, n)` |
 
 The hypergeometric distribution can be approximated by a binomial distribution when the population is large compared to the sample size.
@@ -179,9 +179,9 @@ The hypergeometric distribution can be approximated by a binomial distribution w
 
 | Concept | Formula |
 |---|---|
-| PMF | \(\frac{\binom{K}{k}\binom{M-K}{n-k}}{\binom{M}{n}}\) |
-| Expected value | \(nK/M\) |
-| Variance | \(n(K/M)(1-K/M)((M-n)/(M-1))\) |
+| PMF | $$\frac{\binom{K}{k}\binom{M-K}{n-k}}{\binom{M}{n}}$$ |
+| Expected value | $$nK/M$$ |
+| Variance | $$n(K/M)(1-K/M)((M-n)/(M-1))$$ |
 | SciPy | `stats.hypergeom(M, n, N)` |
 | PMF in SciPy | `stats.hypergeom.pmf(k, M, n, N)` |
 | CDF in SciPy | `stats.hypergeom.cdf(k, M, n, N)` |

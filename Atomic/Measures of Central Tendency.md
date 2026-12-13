@@ -21,9 +21,9 @@ $$
 $$
 
 Where:
-- \(x_i\): Individual observation.
+- $$x_i$$: Individual observation.
 - `n`: Number of observations.
-- \(\bar{x}\): Sample mean.
+- $$\bar{x}$$: Sample mean.
 
 ### Example
 
@@ -55,12 +55,12 @@ A weighted mean is used when observations have different levels of importance or
 Each observation is multiplied by its corresponding weight.
 
 $$
-\bar{x}_w=\frac{\sum_{i=1}^{n}w_ix_i}{\sum_{i=1}^{n}w_i}
+\bar{x}_w=\frac{\displaystyle \sum_{i=1}^{n}w_ix_i}{\displaystyle \sum_{i=1}^{n}w_i}
 $$
 
 Where:
-- \(x_i\): Individual value.
-- \(w_i\): Weight assigned to that value.
+- $x_i$: Individual value.
+- $w_i$: Weight assigned to that value.
 - `n`: Number of observations.
 
 ### Example
@@ -341,10 +341,10 @@ data.mode()
 
 | Measure | Formula / Function |
 |---|---|
-| Arithmetic mean | \(\bar{x}=\frac{1}{n}\sum x_i\) |
-| Weighted mean | \(\bar{x}_w=\frac{\sum w_ix_i}{\sum w_i}\) |
-| Median (odd n) | \(x_{((n+1)/2)}\) |
-| Median (even n) | \(\frac{x_{(n/2)}+x_{(n/2+1)}}{2}\) |
+| Arithmetic mean | $$\bar{x}=\frac{1}{n}\sum x_i$$ |
+| Weighted mean | $$\bar{x}_w=\frac{\sum w_ix_i}{\sum w_i}$$ |
+| Median (odd n) | $$x_{((n+1)/2)}$$ |
+| Median (even n) | $$\frac{x_{(n/2)}+x_{(n/2+1)}}{2}$$ |
 | Mode | Most frequent value |
 | NumPy mean | `np.mean(data)` |
 | NumPy median | `np.median(data)` |

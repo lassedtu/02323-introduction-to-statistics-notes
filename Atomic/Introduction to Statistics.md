@@ -60,10 +60,10 @@ A good sample should represent the population as accurately as possible.
 |---|---|---|
 | Meaning | Entire group | Subset of the group |
 | Size | `N` | `n` |
-| Mean | \(\mu\) | \(\bar{x}\) |
-| Variance | \(\sigma^2\) | \(s^2\) |
-| Standard deviation | \(\sigma\) | `s` |
-| Proportion | \(p\) | \(\hat{p}\) |
+| Mean | $$\mu$$ | $$\bar{x}$$ |
+| Variance | $$\sigma^2$$ | $$s^2$$ |
+| Standard deviation | $$\sigma$$ | `s` |
+| Proportion | $$p$$ | $$\hat{p}$$ |
 
 Population values are called **parameters**.
 
@@ -86,10 +86,10 @@ Common parameters and statistics:
 
 | Property | Population parameter | Sample statistic |
 |---|---|---|
-| Mean | \(\mu\) | \(\bar{x}\) |
-| Variance | \(\sigma^2\) | \(s^2\) |
-| Standard deviation | \(\sigma\) | `s` |
-| Proportion | \(p\) | \(\hat{p}\) |
+| Mean | $$\mu$$ | $$\bar{x}$$ |
+| Variance | $$\sigma^2$$ | $$s^2$$ |
+| Standard deviation | $$\sigma$$ | `s` |
+| Proportion | $$p$$ | $$\hat{p}$$ |
 
 ## Types of Data
 
@@ -334,20 +334,20 @@ Possible explanations for a correlation:
 
 | Symbol | Meaning |
 |---|---|
-| \(N\) | Population size |
-| \(n\) | Sample size |
-| \(\mu\) | Population mean |
-| \(\bar{x}\) | Sample mean |
-| \(\sigma^2\) | Population variance |
-| \(s^2\) | Sample variance |
-| \(\sigma\) | Population standard deviation |
+| $$N$$ | Population size |
+| $$n$$ | Sample size |
+| $$\mu$$ | Population mean |
+| $$\bar{x}$$ | Sample mean |
+| $$\sigma^2$$ | Population variance |
+| $$s^2$$ | Sample variance |
+| $$\sigma$$ | Population standard deviation |
 | `s` | Sample standard deviation |
-| \(p\) | Population proportion or probability |
-| \(\hat{p}\) | Sample proportion |
-| \(X\) | Random variable |
-| \(x\) | Observed value |
-| \(E(X)\) | Expected value of a random variable |
-| \(Var(X)\) | Variance of a random variable |
+| $$p$$ | Population proportion or probability |
+| $$\hat{p}$$ | Sample proportion |
+| $$X$$ | Random variable |
+| $$x$$ | Observed value |
+| $$E(X)$$ | Expected value of a random variable |
+| $$Var(X)$$ | Variance of a random variable |
 
 ## Using Python
 

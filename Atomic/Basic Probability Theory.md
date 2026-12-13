@@ -1,5 +1,3 @@
-# Basic Probability Theory
-
 Probability measures how likely an event is to occur. It provides the foundation for statistical models, probability distributions and statistical inference.
 
 ## Main Concepts
